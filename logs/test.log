@@ -1,0 +1,6 @@
+2026-03-12 13:31:56,570 - pages.base_page - INFO - Typing into element: ('id', 'username')
+2026-03-12 13:31:56,572 - pages.base_page - INFO - Finding element: ('id', 'username')
+2026-03-12 13:31:56,973 - pages.base_page - INFO - Typing into element: ('id', 'password')
+2026-03-12 13:31:56,974 - pages.base_page - INFO - Finding element: ('id', 'password')
+2026-03-12 13:31:57,161 - pages.base_page - INFO - Clicking element: ('tag name', 'i')
+2026-03-12 13:31:57,162 - pages.base_page - INFO - Finding element: ('tag name', 'i')

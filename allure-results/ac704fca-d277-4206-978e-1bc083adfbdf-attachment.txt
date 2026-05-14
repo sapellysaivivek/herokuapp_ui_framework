@@ -1,0 +1,6 @@
+[32mINFO    [0m pages.base_page:base_page.py:26 Typing into element: ('id', 'username')
+[32mINFO    [0m pages.base_page:base_page.py:15 Finding element: ('id', 'username')
+[32mINFO    [0m pages.base_page:base_page.py:26 Typing into element: ('id', 'password')
+[32mINFO    [0m pages.base_page:base_page.py:15 Finding element: ('id', 'password')
+[32mINFO    [0m pages.base_page:base_page.py:21 Clicking element: ('tag name', 'i')
+[32mINFO    [0m pages.base_page:base_page.py:15 Finding element: ('tag name', 'i')
